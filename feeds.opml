@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<opml version="2.0">
+    <head>
+        <title>Tech Feeds Definitivo</title>
+        <dateCreated>Tue, 14 Apr 2026 21:44:32 UTC</dateCreated>
+    </head>
+    <body>
+        <outline text="Kubernetes &amp; Cloud Native">
+            <outline title="&quot;cloud native tool&quot; - Google News" text="&quot;cloud native tool&quot; - Google News" xmlUrl="https://news.google.com/news/rss/search?q=cloud%20native%20tool&amp;hl=en" type="rss" htmlUrl="https://news.google.com/search?q=cloud+native+tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" />
+            <outline title="Cloud Native Computing Foundation" text="Cloud Native Computing Foundation" xmlUrl="https://www.cncf.io/feed/" type="rss" htmlUrl="https://www.cncf.io/" />
+            <outline title="Kubernetes Official Blog" text="Kubernetes Official Blog" xmlUrl="https://kubernetes.io/feed.xml" type="rss" htmlUrl="https://kubernetes.io/blog/" />
+            <outline title="Kubernetes Podcast from Google" text="Kubernetes Podcast from Google" xmlUrl="https://rss.libsyn.com/shows/419861/destinations/3486674.xml" type="rss" htmlUrl="https://kubernetespodcast.com" />
+            <outline title="Last Week in Kubernetes Development" text="Last Week in Kubernetes Development" xmlUrl="https://lwkd.info/feed.xml" type="rss" htmlUrl="https://lwkd.info" />
+        </outline>
+        <outline text="Cloud Platforms &amp; Infrastructure">
+            <outline title="AWS Architecture Blog" text="AWS Architecture Blog" xmlUrl="https://www.awsarchitectureblog.com/atom.xml" type="rss" htmlUrl="https://www.awsarchitectureblog.com/" />
+            <outline title="AWS CloudFormation Release Notes" text="AWS CloudFormation Release Notes" xmlUrl="https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-cloudformation-release-notes.rss" type="rss" htmlUrl="https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/" />
+            <outline title="AWS Official Blog" text="AWS Official Blog" xmlUrl="https://aws.amazon.com/blogs/aws/feed/" type="rss" htmlUrl="https://aws.amazon.com/blogs/aws/" />
+            <outline title="Build5Nines – Azure &amp; cloud blog" text="Build5Nines – Azure &amp; cloud blog" xmlUrl="https://build5nines.com/feed/" type="rss" htmlUrl="https://build5nines.com" />
+            <outline title="Cloud Blog" text="Cloud Blog" xmlUrl="https://cloudblog.withgoogle.com/rss/" type="rss" htmlUrl="https://cloud.google.com/blog/" />
+            <outline title="CloudKatha – AWS tips &amp; cost optimization" text="CloudKatha – AWS tips &amp; cost optimization" xmlUrl="https://cloudkatha.com/feed/" type="rss" htmlUrl="https://cloudkatha.com" />
+            <outline title="CloudTweaks" text="CloudTweaks" xmlUrl="https://cloudtweaks.com/feed/" type="rss" htmlUrl="https://cloudtweaks.com" />
+            <outline title="DigitalOcean: Cloud computing designed for developers" text="DigitalOcean: Cloud computing designed for developers" xmlUrl="https://blog.digitalocean.com/rss/" type="rss" htmlUrl="https://blog.digitalocean.com/" />
+            <outline title="DZone Cloud Architecture Zone" text="DZone Cloud Architecture Zone" xmlUrl="https://feeds.dzone.com/cloud-architecture" type="rss" htmlUrl="https://dzone.com/cloud-architecture" />
+            <outline title="Google Cloud Platform" text="Google Cloud Platform" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJS9pqu9BzkAMNTmzNMNhvg" type="rss" htmlUrl="http://www.youtube.com/channel/UCJS9pqu9BzkAMNTmzNMNhvg" />
+            <outline title="Google Cloud Platform — Developer Advocates — Medium" text="Google Cloud Platform — Developer Advocates — Medium" xmlUrl="https://medium.com/feed/google-cloud" type="rss" htmlUrl="https://medium.com/google-cloud?source=rss----e52cf94d98af---4" />
+            <outline title="Hashicorp Blog" text="Hashicorp Blog" xmlUrl="https://www.hashicorp.com/blog/feed.xml" type="rss" htmlUrl="https://www.hashicorp.com/blog" />
+            <outline title="Microsoft Cloud Platform" text="Microsoft Cloud Platform" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSgzRJMqIiCNtoM6Q7Q9Lqw" type="rss" htmlUrl="http://www.youtube.com/channel/UCSgzRJMqIiCNtoM6Q7Q9Lqw" />
+            <outline title="Microsoft Integration &amp; Cloud Architect" text="Microsoft Integration &amp; Cloud Architect" xmlUrl="http://microsoftintegration.guru/feed/" type="rss" htmlUrl="http://microsoftintegration.guru/" />
+            <outline title="Revista Cloud Computing" text="Revista Cloud Computing" xmlUrl="https://www.revistacloudcomputing.com/feed/" type="rss" htmlUrl="https://www.revistacloudcomputing.com/" />
+            <outline title="The Cloudflare Blog" text="The Cloudflare Blog" xmlUrl="https://blog.cloudflare.com/rss/" type="rss" htmlUrl="https://blog.cloudflare.com/" />
+            <outline title="VMware Cloud" text="VMware Cloud" xmlUrl="https://blogs.vmware.com/cloud/feed/" type="rss" htmlUrl="https://blogs.vmware.com/cloud/" />
+        </outline>
+        <outline text="DevOps, SRE &amp; Observability">
+            <outline title="Datadog" text="Datadog" xmlUrl="https://feeds.feedburner.com/Datadog" type="rss" htmlUrl="https://www.datadoghq.com/" />
+            <outline title="DevOps.com" text="DevOps.com" xmlUrl="https://devops.com/feed/" type="rss" htmlUrl="https://devops.com/" />
+            <outline title="Linux Foundation - Blog" text="Linux Foundation - Blog" xmlUrl="https://www.linuxfoundation.org/blog/rss.xml" type="rss" htmlUrl="https://www.linuxfoundation.org/blog" />
+            <outline title="SRE Weekly – reliability &amp; incidents" text="SRE Weekly – reliability &amp; incidents" xmlUrl="https://sreweekly.com/feed/" type="rss" htmlUrl="https://sreweekly.com" />
+        </outline>
+        <outline text="Engineering Blogs">
+            <outline title="Asana Engineering" text="Asana Engineering" xmlUrl="https://blog.asana.com/category/eng/feed/" type="rss" htmlUrl="https://blog.asana.com/category/eng" />
+            <outline title="Atlassian Engineering" text="Atlassian Engineering" xmlUrl="https://blog.developer.atlassian.com/feed/" type="rss" htmlUrl="https://blog.developer.atlassian.com" />
+            <outline title="Canva Engineering" text="Canva Engineering" xmlUrl="https://engineering.canva.com/feed/" type="rss" htmlUrl="https://engineering.canva.com" />
+            <outline title="Datadog Engineering" text="Datadog Engineering" xmlUrl="https://www.datadoghq.com/blog/engineering/rss/" type="rss" htmlUrl="https://www.datadoghq.com/blog/engineering/" />
+            <outline title="Discord Engineering" text="Discord Engineering" xmlUrl="https://discord.com/blog/category/engineering/rss" type="rss" htmlUrl="https://discord.com/category/engineering" />
+            <outline title="DoorDash" text="DoorDash" xmlUrl="https://careersatdoordash.com/feed/" type="rss" htmlUrl="https://careersatdoordash.com/" />
+            <outline title="Dropbox Tech Blog" text="Dropbox Tech Blog" xmlUrl="https://dropbox.tech/feed" type="rss" htmlUrl="https://dropbox.tech" />
+            <outline title="Figma Engineering" text="Figma Engineering" xmlUrl="https://www.figma.com/blog/engineering/rss/" type="rss" htmlUrl="https://www.figma.com/blog/engineering/" />
+            <outline title="GitHub Engineering" text="GitHub Engineering" xmlUrl="https://github.blog/category/engineering/feed/" type="rss" htmlUrl="https://github.blog/category/engineering" />
+            <outline title="GitLab" text="GitLab" xmlUrl="https://about.gitlab.com/atom.xml" type="rss" htmlUrl="https://www.gitlab.com/" />
+            <outline title="LinkedIn Engineering" text="LinkedIn Engineering" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCjYTlrKh4XuEcFQHAqdCVhg" type="rss" htmlUrl="http://www.youtube.com/channel/UCjYTlrKh4XuEcFQHAqdCVhg" />
+            <outline title="Meta Engineering" text="Meta Engineering" xmlUrl="https://engineering.fb.com/feed/" type="rss" htmlUrl="https://engineering.fb.com" />
+            <outline title="Pinterest Engineering" text="Pinterest Engineering" xmlUrl="https://medium.com/feed/pinterest-engineering" type="rss" htmlUrl="https://medium.com/pinterest-engineering" />
+            <outline title="Shopify Engineering" text="Shopify Engineering" xmlUrl="https://shopify.engineering/rss" type="rss" htmlUrl="https://shopify.engineering" />
+            <outline title="Slack Engineering" text="Slack Engineering" xmlUrl="https://slack.engineering/feed/" type="rss" htmlUrl="https://slack.engineering" />
+            <outline title="Spotify Engineering Blog" text="Spotify Engineering Blog" xmlUrl="https://engineering.atspotify.com/feed/" type="rss" htmlUrl="https://engineering.atspotify.com" />
+            <outline title="Stripe Blog" text="Stripe Blog" xmlUrl="https://stripe.com/blog/feed.rss" type="rss" htmlUrl="https://stripe.com/blog" />
+            <outline title="Stripe Engineering" text="Stripe Engineering" xmlUrl="https://stripe.com/engineering/rss" type="rss" htmlUrl="https://stripe.com/engineering" />
+            <outline title="The Netflix Tech Blog" text="The Netflix Tech Blog" xmlUrl="http://techblog.netflix.com/feeds/posts/default" type="rss" htmlUrl="http://techblog.netflix.com/" />
+            <outline title="Uber Engineering" text="Uber Engineering" xmlUrl="https://eng.uber.com/feed/" type="rss" htmlUrl="https://eng.uber.com" />
+        </outline>
+        <outline text="Architecture &amp; Engineering Insights">
+            <outline title="Dan Luu – programming &amp; performance" text="Dan Luu – programming &amp; performance" xmlUrl="https://danluu.com/atom.xml" type="rss" htmlUrl="https://danluu.com" />
+            <outline title="InfoQ – software architecture &amp; AI" text="InfoQ – software architecture &amp; AI" xmlUrl="https://feed.infoq.com" type="rss" htmlUrl="https://www.infoq.com" />
+            <outline title="Julia Evans – technical writing" text="Julia Evans – technical writing" xmlUrl="https://jvns.ca/atom.xml" type="rss" htmlUrl="https://jvns.ca" />
+            <outline title="Martin Kleppmann – distributed systems" text="Martin Kleppmann – distributed systems" xmlUrl="https://martin.kleppmann.com/rss.xml" type="rss" htmlUrl="https://martin.kleppmann.com" />
+            <outline title="The Pragmatic Engineer" text="The Pragmatic Engineer" xmlUrl="https://blog.pragmaticengineer.com/rss/" type="rss" htmlUrl="https://blog.pragmaticengineer.com" />
+        </outline>
+        <outline text="Tech News &amp; Analysis">
+            <outline title="&quot;CESGA&quot; - Google News" text="&quot;CESGA&quot; - Google News" xmlUrl="https://news.google.com/news/rss/search?q=CESGA&amp;hl=es-419-ES&amp;gl=ES&amp;ceid=ES:es-419" type="rss" htmlUrl="https://news.google.com/search?q=CESGA&amp;hl=es&amp;gl=ES&amp;ceid=ES:es" />
+            <outline title="&quot;cluster TIC Galicia&quot; - Google News" text="&quot;cluster TIC Galicia&quot; - Google News" xmlUrl="https://news.google.com/news/rss/search?q=cluster%20TIC%20Galicia&amp;hl=es-419-ES&amp;gl=ES&amp;ceid=ES:es-419" type="rss" htmlUrl="https://news.google.com/search?q=cluster+TIC+Galicia&amp;hl=es&amp;gl=ES&amp;ceid=ES:es" />
+            <outline title="&quot;telecom España&quot; - Google News" text="&quot;telecom España&quot; - Google News" xmlUrl="https://news.google.com/news/rss/search?q=telecom%20Espa%C3%B1a&amp;hl=en" type="rss" htmlUrl="https://news.google.com/search?q=telecom+Espa%C3%B1a&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" />
+            <outline title="Engadget" text="Engadget" xmlUrl="https://www.engadget.com/rss.xml" type="rss" htmlUrl="https://www.engadget.com" />
+            <outline title="Entre Dev Y Ops" text="Entre Dev Y Ops" xmlUrl="https://www.entredevyops.es/rss.xml" type="rss" htmlUrl="https://www.entredevyops.es/" />
+            <outline title="Google Developers Blog" text="Google Developers Blog" xmlUrl="https://feeds.feedburner.com/GDBcode" type="rss" htmlUrl="https://googledevelopers.blogspot.com/" />
+            <outline title="Hacker News – Launches" text="Hacker News – Launches" xmlUrl="https://hnrss.org/frontpage" type="rss" htmlUrl="https://news.ycombinator.com" />
+            <outline title="Hacker News – Show HN" text="Hacker News – Show HN" xmlUrl="https://hnrss.org/show" type="rss" htmlUrl="https://news.ycombinator.com" />
+            <outline title="Product Hunt" text="Product Hunt" xmlUrl="https://www.producthunt.com/feed" type="rss" htmlUrl="https://www.producthunt.com" />
+            <outline title="Reddit Engineering" text="Reddit Engineering" xmlUrl="https://www.reddit.com/r/RedditEng/.rss" type="rss" htmlUrl="https://www.reddit.com/r/RedditEng/" />
+            <outline title="TechCrunch" text="TechCrunch" xmlUrl="https://techcrunch.com/feed/" type="rss" htmlUrl="https://techcrunch.com" />
+            <outline title="TechCrunch – Startups" text="TechCrunch – Startups" xmlUrl="https://techcrunch.com/startups/feed/" type="rss" htmlUrl="https://techcrunch.com/startups" />
+            <outline title="TechRepublic – Cloud" text="TechRepublic – Cloud" xmlUrl="https://www.techrepublic.com/topic/cloud/feed/" type="rss" htmlUrl="https://www.techrepublic.com/topic/cloud/" />
+            <outline title="The New Stack" text="The New Stack" xmlUrl="https://thenewstack.io/feed" type="rss" htmlUrl="https://thenewstack.io/" />
+            <outline title="The Verge – Technology" text="The Verge – Technology" xmlUrl="https://www.theverge.com/rss/index.xml" type="rss" htmlUrl="https://www.theverge.com" />
+            <outline title="VentureBeat" text="VentureBeat" xmlUrl="https://venturebeat.com/feed/" type="rss" htmlUrl="https://venturebeat.com" />
+        </outline>
+        <outline text="Startups &amp; Product">
+            <outline title="Andrew Chen – essays on tech &amp; growth" text="Andrew Chen – essays on tech &amp; growth" xmlUrl="https://andrewchen.com/feed/" type="rss" htmlUrl="https://andrewchen.com" />
+            <outline title="Benedict Evans" text="Benedict Evans" xmlUrl="https://www.ben-evans.com/benedictevans/rss" type="rss" htmlUrl="https://www.ben-evans.com/benedictevans" />
+            <outline title="Both Sides of the Table – Mark Suster" text="Both Sides of the Table – Mark Suster" xmlUrl="https://bothsidesofthetable.com/feed/" type="rss" htmlUrl="https://bothsidesofthetable.com" />
+            <outline title="First Round Review" text="First Round Review" xmlUrl="https://review.firstround.com/feed" type="rss" htmlUrl="https://review.firstround.com" />
+            <outline title="Forbes Entrepreneurs" text="Forbes Entrepreneurs" xmlUrl="https://www.forbes.com/entrepreneurs/feed/" type="rss" htmlUrl="https://www.forbes.com/entrepreneurs" />
+            <outline title="SaaStr – SaaS &amp; AI community" text="SaaStr – SaaS &amp; AI community" xmlUrl="https://www.saastr.com/feed/" type="rss" htmlUrl="https://www.saastr.com" />
+            <outline title="Sachin Rekhi – product essays" text="Sachin Rekhi – product essays" xmlUrl="https://www.sachinrekhi.com/feed.xml" type="rss" htmlUrl="https://www.sachinrekhi.com" />
+            <outline title="Sam Altman – startup essays" text="Sam Altman – startup essays" xmlUrl="https://blog.samaltman.com/posts.atom" type="rss" htmlUrl="https://blog.samaltman.com" />
+            <outline title="Steve Blank – Lean Startup" text="Steve Blank – Lean Startup" xmlUrl="https://steveblank.com/feed/" type="rss" htmlUrl="https://steveblank.com" />
+            <outline title="Y Combinator Blog" text="Y Combinator Blog" xmlUrl="https://www.ycombinator.com/blog/feed" type="rss" htmlUrl="https://www.ycombinator.com/blog" />
+        </outline>
+    </body>
+</opml>
